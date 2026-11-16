@@ -195,7 +195,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "667-ERA-6ARW512V"
+		(property "Mouser_PN" "667-ERA-6ARW512V"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -371,7 +371,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "640-SWT0110020010SSA"
+		(property "Mouser_PN" "640-SWT0110020010SSA"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -653,7 +653,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" ""
+		(property "Mouser_PN" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1165,7 +1165,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "356-ESP32-C6MINI1UH4"
+		(property "Mouser_PN" "356-ESP32-C6MINI1UH4"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2115,7 +2115,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" ""
+		(property "Mouser_PN" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2398,7 +2398,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "640-USB4105-GF-A"
+		(property "Mouser_PN" "640-USB4105-GF-A"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2799,7 +2799,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "80-C0805C105J4RACLR"
+		(property "Mouser_PN" "80-C0805C105J4RACLR"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2971,7 +2971,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "667-ERA-6ARW512V"
+		(property "Mouser_PN" "667-ERA-6ARW512V"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3143,7 +3143,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "80-C0805C105J4RACLR"
+		(property "Mouser_PN" "80-C0805C105J4RACLR"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3315,7 +3315,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "667-ERA-6ARW512V"
+		(property "Mouser_PN" "667-ERA-6ARW512V"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3487,7 +3487,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "80-C0805C104J4RAUTO"
+		(property "Mouser_PN" "80-C0805C104J4RAUTO"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4062,7 +4062,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "630-HSMH-H170"
+		(property "Mouser_PN" "630-HSMH-H170"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4285,7 +4285,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "80-C0805C104J4RAUTO"
+		(property "Mouser_PN" "80-C0805C104J4RAUTO"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4457,7 +4457,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "963-MSASL21GBB5226MT"
+		(property "Mouser_PN" "963-MSASL21GBB5226MT"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4642,7 +4642,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "630-HSMH-H170"
+		(property "Mouser_PN" "630-HSMH-H170"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4865,7 +4865,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "667-ERA-6ARW512V"
+		(property "Mouser_PN" "667-ERA-6ARW512V"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5037,7 +5037,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "603-RT0805BRD0710KL"
+		(property "Mouser_PN" "603-RT0805BRD0710KL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5209,7 +5209,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "603-RT0805BRD0710KL"
+		(property "Mouser_PN" "603-RT0805BRD0710KL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5381,7 +5381,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "80-C0805C105J4RACLR"
+		(property "Mouser_PN" "80-C0805C105J4RACLR"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5553,7 +5553,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "667-ERA-6ARW512V"
+		(property "Mouser_PN" "667-ERA-6ARW512V"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5725,7 +5725,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" ""
+		(property "Mouser_PN" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6125,7 +6125,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "640-SWT0110020010SSA"
+		(property "Mouser_PN" "640-SWT0110020010SSA"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6354,6 +6354,50 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "39a21ec6-adba-43bf-a4ac-5aabf5997278")
+	)
+	(gr_text "RX"
+		(at 85.018571 61.976 0)
+		(layer "F.SilkS")
+		(uuid "84138fb6-8298-4468-a9ed-f75475811623")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "5V"
+		(at 85.09 56.896 0)
+		(layer "F.SilkS")
+		(uuid "de2574a8-6288-42d8-a782-f1ac2ab7b15c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "TX"
+		(at 85.137619 59.436 0)
+		(layer "F.SilkS")
+		(uuid "6315f5c4-1fcf-4be0-8836-f9929ab766b5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "G"
+		(at 85.494762 64.516 0)
+		(layer "F.SilkS")
+		(uuid "1e723963-daf6-4678-b619-0c67791812aa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
 	)
 	(gr_text "CA9M7"
 		(at 64.516 82.55 270)

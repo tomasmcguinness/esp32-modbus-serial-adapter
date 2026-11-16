@@ -5870,7 +5870,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "80-C0805C104J4RAUTO"
+		(property "Mouser_PN" "187-CL21B104KBCNNNC"
 			(at 113.03 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -5974,7 +5974,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "603-RT0805BRD0710KL"
+		(property "Mouser_PN" "603-RC0805FR-0710KL"
 			(at 213.36 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6076,7 +6076,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "640-SWT0110020010SSA"
+		(property "Mouser_PN" "640-SWT0110020010SSA"
 			(at 217.17 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6412,7 +6412,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "80-C0805C104J4RAUTO"
+		(property "Mouser_PN" "187-CL21B104KBCNNNC"
 			(at 120.65 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -6527,7 +6527,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "630-HSMH-H170"
+		(property "Mouser_PN" "859-LTST-C171KRKT"
 			(at 44.45 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -6709,7 +6709,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "667-ERA-6ARW512V"
+		(property "Mouser_PN" "603-RC0805FR-075K1L"
 			(at 44.45 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -6902,7 +6902,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "630-HSMH-H170"
+		(property "Mouser_PN" "859-LTST-C171KRKT"
 			(at 34.29 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -7006,7 +7006,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "80-C0805C105J4RACLR"
+		(property "Mouser_PN" "80-C0805C105J4RACLR"
 			(at 250.19 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -7109,7 +7109,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "963-MSASL21GBB5226MT"
+		(property "Mouser_PN" "963-MSASL21GBB5226MT"
 			(at 100.33 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -7213,7 +7213,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "667-ERA-6ARW512V"
+		(property "Mouser_PN" "603-RC0805FR-075K1L"
 			(at 71.12 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7571,7 +7571,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MAX3485"
+		(property "Value" "THVD1400DR"
 			(at 117.7133 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7593,7 +7593,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.maximintegrated.com/en/ds/MAX3483-MAX3491.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/thvd1400.pdf"
 			(at 115.57 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -7615,7 +7615,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_PN" ""
+		(property "Manufacturer_PN" "THVD1400DR"
 			(at 115.57 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -7626,7 +7626,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" ""
+		(property "Mouser_PN" "595-THVD1400DR"
 			(at 115.57 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7825,7 +7825,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "667-ERA-6ARW512V"
+		(property "Mouser_PN" "603-RC0805FR-07120RL"
 			(at 172.72 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -7927,7 +7927,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "640-SWT0110020010SSA"
+		(property "Mouser_PN" "640-SWT0110020010SSA"
 			(at 237.49 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -8187,7 +8187,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" ""
+		(property "Mouser_PN" ""
 			(at 48.26 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8273,6 +8273,17 @@
 			)
 		)
 		(property "Description" "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
+			(at 233.68 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser_PN" "621-AP2112K-3.3TRG1"
 			(at 233.68 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8541,7 +8552,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "80-C0805C105J4RACLR"
+		(property "Mouser_PN" "80-C0805C105J4RACLR"
 			(at 248.92 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -8800,7 +8811,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "80-C0805C105J4RACLR"
+		(property "Mouser_PN" "80-C0805C105J4RACLR"
 			(at 215.9 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -9060,7 +9071,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "667-ERA-6ARW512V"
+		(property "Mouser_PN" "603-RC0805FR-075K1L"
 			(at 74.93 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9109,7 +9120,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x04_Pin"
+		(property "Value" "Conn_01x03_Pin"
 			(at 191.77 147.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9164,7 +9175,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" ""
+		(property "Mouser_PN" "651-1935174"
 			(at 190.5 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9270,7 +9281,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "356-ESP32-C6MINI1UH4"
+		(property "Mouser_PN" "356-ESP32-C6MINI1UH4"
 			(at 147.32 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9527,7 +9538,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "603-RT0805BRD0710KL"
+		(property "Mouser_PN" "603-RC0805FR-0710KL"
 			(at 250.19 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -9787,7 +9798,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "667-ERA-6ARW512V"
+		(property "Mouser_PN" "603-RC0805FR-075K1L"
 			(at 34.29 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -9889,7 +9900,7 @@
 				)
 			)
 		)
-		(property "Mouse_PN" "640-USB4105-GF-A"
+		(property "Mouser_PN" "640-USB4105-GF-A"
 			(at 33.02 82.55 0)
 			(hide yes)
 			(show_name no)

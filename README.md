@@ -39,7 +39,7 @@ I adapted an ethernet patch cable to give me the right A/B terminal connections.
 
 Exposes readings like flow and return temperatures in addition to a read only thermostat over the Heat Pump Device Type. 
 
-It also reports on hot water status. I'm using it in my Matter powered Heating Monitor project.
+It also reports on hot water status. I'm using it in my Matter powered [Heating Monitor](https://github.com/tomasmcguinness/matter-js-heating-monitor) project.
 
 <img width="1013" height="353" alt="image" src="https://github.com/user-attachments/assets/c95cb5a3-31ae-46ff-9808-e3d10a7424a8" />
 

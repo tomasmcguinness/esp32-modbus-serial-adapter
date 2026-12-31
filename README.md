@@ -15,7 +15,7 @@ If you wish to purchase a pre-assembled board, I make them available to buy from
 
 # Examples
 
-At present, there are three Matter based example available. I have these three devices at home and I use my boards to get information from them!
+At present, there are three Matter based example available. I have these three devices at home and I use my boards to get information from them! You can read more in the README.md under the examples folder.
 
 ## Matter
 
@@ -43,5 +43,7 @@ It also reports on hot water status. I'm using it in my Matter powered Heating M
 
 <img width="1013" height="353" alt="image" src="https://github.com/user-attachments/assets/c95cb5a3-31ae-46ff-9808-e3d10a7424a8" />
 
+## ESPHome
 
+I have no written up any ESPHome samples, but I will if anyone needs help.
 
